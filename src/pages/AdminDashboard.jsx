@@ -11,12 +11,48 @@ export default function AdminDashboard() {
         <button onClick={logout} className="underline">Logout</button>
       </div>
 
-      <p className="text-sm mt-2">Logged in: {user?.mobile} ({user?.role})</p>
+      <p className="text-sm mt-2">
+        Logged in: {user?.mobile} ({user?.role})
+      </p>
 
-      <div className="mt-6 flex gap-4">
-        <Link className="bg-black text-white px-4 py-2 rounded" to="/admin/employees">
+      {/* Admin Actions */}
+      <div className="mt-6 flex flex-wrap gap-4">
+
+        <Link
+          className="bg-black text-white px-4 py-2 rounded"
+          to="/admin/employees"
+        >
           Manage Employees
         </Link>
+
+        <Link
+          className="bg-slate-800 text-white px-4 py-2 rounded"
+          to="/admin/payroll/setup"
+        >
+          Payroll Setup
+        </Link>
+
+        <Link
+          className="bg-slate-700 text-white px-4 py-2 rounded"
+          to="/admin/payroll/holidays"
+        >
+          Holiday Management
+        </Link>
+
+        <Link
+          className="bg-slate-600 text-white px-4 py-2 rounded"
+          to="/admin/payroll/run"
+        >
+          Run Payroll
+        </Link>
+
+        <Link
+          to="/admin/payroll/payslips"
+          className="bg-purple-600 text-white px-4 py-2 rounded"
+        >
+          Payslips
+        </Link>
+
       </div>
     </div>
   );

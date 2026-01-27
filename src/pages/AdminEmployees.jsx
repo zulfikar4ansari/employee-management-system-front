@@ -104,6 +104,14 @@ export default function AdminEmployees() {
                         Face
                       </Link>
 
+                      {/* ✅ ADD THIS */}
+                      <Link
+                        className="underline text-blue-700"
+                        to={`/admin/payroll/setup/${e.employeeId}`}
+                      >
+                        Payroll
+                      </Link>
+
                       <button
                         className="underline text-red-600"
                         onClick={() => delEmp(e.employeeId)}
